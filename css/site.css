@@ -257,6 +257,7 @@ p { margin: 0 0 1.1em; }
 .post-thumb svg { width: 56px; height: 56px; }
 .thumb-creativity { background: linear-gradient(135deg, #F6E6C8, #EFD3A0); color: var(--gold-deep); }
 .thumb-purpose    { background: linear-gradient(135deg, var(--violet-soft), #D9C6EE); color: var(--violet); }
+.thumb-lessons  { background: linear-gradient(135deg, #FBE3D2, #F3C29E); color: #B3541E; }
 .thumb-share      { background: linear-gradient(135deg, #2E1A47, #5A3487); color: var(--gold); }
 .post-body { padding: 22px 24px 26px; }
 .post-body h3 { font-size: 1.4rem; margin-bottom: .35em; }

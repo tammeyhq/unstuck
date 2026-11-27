@@ -7,6 +7,7 @@ import os, html
 
 UNSTUCK = "https://inspirationtounstuck.com"
 TB = "https://tammeybrown.com"
+SWM = "https://scrapwithme.com"
 
 # (slug, title, one-line summary, original site)
 SECTIONS = [
@@ -56,11 +57,28 @@ SECTIONS = [
     ("meta-descriptions-and-how-to-use-them-a-beginners-guide", "Meta Descriptions: A Beginner's Guide", "The short summary that shows up in search results.", TB),
     ("choosing-your-colors", "Choosing Your Colors", "How to pick colors that feel like you.", TB),
   ]),
+  ("lessons", "Lessons from the journey",
+   "Short, honest reflections on fear, doubt, goals and getting unstuck, from my own road.", [
+    ("perception-what-an-intriguing-thought", "Perception: What an Intriguing Thought", "Your story is yours alone, and how you see it changes everything.", SWM),
+    ("anxiety-real-or-just-a-feeling", "Anxiety: Real or Just a Feeling?", "What I do on the days that just stomp on me.", SWM),
+    ("feeling-stuck", "Feeling Stuck?", "What fear was keeping me from, and the question that got me moving.", SWM),
+    ("what-is-a-goal", "What Is a Goal?", "Not the soccer kind: a simple look at aims worth working toward.", SWM),
+    ("burdens", "Burdens", "Watching friends set down what they had been carrying.", SWM),
+    ("who-is-influenced-by-you", "Who Is Influenced by You?", "My big sister, and the quiet ways we shape the people around us.", SWM),
+    ("job-hunting-career-seeking-what-next", "Knowing Me", "When it's time for a change: taking stock of what you love and what you're good at.", SWM),
+    ("is-it-really-anger-or-something-else", "Is It Really Anger or Something Else?", "Why anger is often an umbrella for the feelings underneath.", SWM),
+    ("boulders-or-pebbles", "Boulders or Pebbles?", "A Montana creek, and the small hurts we don't notice we're carrying.", SWM),
+    ("seeds-of-doubt", "Seeds of Doubt", "A first garden, and digging out the doubts others planted.", SWM),
+    ("the-starfish", "The Starfish", "Why making a difference for one person still matters.", SWM),
+    ("setting-goals", "Setting Goals", "Cutting through the noise to choose what really matters.", SWM),
+    ("confront", "Confront", "An aha moment about facing the hurts I tend to stuff down.", SWM),
+  ]),
 ]
 
 ICONS = {
   "creativity": '<path d="M20.2 3.8a5.5 5.5 0 0 0-7.8 0L5 11.2V19h7.8l7.4-7.4a5.5 5.5 0 0 0 0-7.8z"/><path d="M16 8 2 22"/><path d="M17.5 15H9"/>',
   "purpose": '<circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/>',
+  "lessons": '<path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/>',
   "share": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="m9.5 9.5 2 2 3.5-3.5"/>',
 }
 
